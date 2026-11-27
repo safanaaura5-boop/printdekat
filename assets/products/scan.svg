@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+  <title id="title">Ilustrasi layanan pindai dokumen</title>
+  <rect width="480" height="360" rx="28" fill="#eff8f5"/>
+  <path d="M153 45h174v210H153z" fill="#fff" stroke="#36866e" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M181 86h118M181 119h90M181 152h104" stroke="#c4e5d9" stroke-width="10" stroke-linecap="round"/>
+  <path d="m96 248 252-61 36 69-253 61z" fill="#52ac8c" stroke="#28765e" stroke-width="10" stroke-linejoin="round"/>
+  <path d="m160 246 153-37" stroke="#d7f5e8" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="337" cy="245" r="8" fill="#fff"/>
+</svg>

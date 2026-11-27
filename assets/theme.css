@@ -1,0 +1,79 @@
+/* PrintDekat — tema global: biru modern, font lebih besar, tata letak padat & rapi */
+:root{
+  --pd-primary:#0066ff;--pd-primary-2:#3d8bff;--pd-ink:#0f172a;--pd-muted:#5b6678;--pd-bg:#f3f7ff;--pd-line:#e1e9f5;
+  --bs-primary:#0066ff;--bs-primary-rgb:0,102,255;--bs-link-color:#0057e0;--bs-link-hover-color:#0047b3;
+  --bs-link-color-rgb:0,87,224;--bs-body-font-family:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --bs-body-color:#0f172a;--bs-border-radius:12px;
+}
+html{font-size:17px}
+body{font-family:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:1rem;line-height:1.6;color:var(--pd-ink);
+  background:radial-gradient(circle at 8% 0%,rgba(0,102,255,.09),transparent 32%),radial-gradient(circle at 95% 5%,rgba(61,139,255,.08),transparent 30%),var(--pd-bg)}
+.small,small{font-size:.9rem}
+.text-secondary,.text-muted{color:#566074!important}
+.pd-muted{color:#566074}
+h1,.h1{font-size:clamp(1.85rem,3vw,2.4rem)}h2,.h2{font-size:clamp(1.55rem,2.4vw,1.95rem)}h3,.h3{font-size:1.5rem}h4,.h4{font-size:1.3rem}h5,.h5{font-size:1.15rem}
+h1,h2,h3,h4,h5,.fw-bold{letter-spacing:-.02em}
+
+/* Tata letak lebih rapat */
+main.container,.main-content{padding-top:1.5rem!important;padding-bottom:2rem!important}
+.py-5{padding-top:2rem!important;padding-bottom:2rem!important}
+.py-4{padding-top:1.5rem!important;padding-bottom:1.5rem!important}
+.mb-5{margin-bottom:2rem!important}.mt-5{margin-top:2rem!important}.mb-4{margin-bottom:1.25rem!important}
+.pd-wrap{max-width:1240px}
+.pd-card .card-body,.card-body{padding:1.5rem}
+.pd-page-hero{padding:1.6rem 1.8rem}
+.row{--bs-gutter-x:1.25rem;--bs-gutter-y:1.25rem}
+
+/* Navbar */
+.navbar,.navbar.pd-nav{padding:.35rem 0;background:rgba(255,255,255,.92)!important;backdrop-filter:blur(14px);border-bottom:1px solid var(--pd-line);box-shadow:0 4px 18px rgba(15,40,90,.05)!important}
+.navbar-brand,.pd-brand{font-weight:800;font-size:1.35rem!important;color:#0f172a!important}
+.navbar-brand i,.pd-brand i{color:var(--pd-primary)}
+.nav-link{font-size:1rem;font-weight:600!important;color:#334155;border-radius:10px;padding:.5rem .9rem!important}
+.nav-link:hover{background:#eaf2ff;color:#0052cc}
+.pd-nav .btn,.navbar .btn{font-size:.95rem;padding:.55rem 1rem}
+
+/* Tombol */
+.btn{font-size:1rem;font-weight:600;border-radius:12px;padding:.6rem 1.1rem}
+.btn-sm{font-size:.9rem;padding:.4rem .8rem;border-radius:10px}
+.btn-lg{font-size:1.1rem;padding:.8rem 1.4rem}
+.btn-primary,.btn-primary-custom{--bs-btn-bg:#0066ff;--bs-btn-border-color:#0066ff;--bs-btn-hover-bg:#0052cc;--bs-btn-hover-border-color:#0052cc;--bs-btn-active-bg:#0047b3;--bs-btn-active-border-color:#0047b3;--bs-btn-disabled-bg:#0066ff;--bs-btn-disabled-border-color:#0066ff;background-color:#0066ff;border-color:#0066ff;color:#fff;box-shadow:0 8px 20px rgba(0,102,255,.22)}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 12px 26px rgba(0,102,255,.3)}
+.btn-outline-primary{--bs-btn-color:#0066ff;--bs-btn-border-color:#0066ff;--bs-btn-hover-bg:#0066ff;--bs-btn-hover-border-color:#0066ff;--bs-btn-active-bg:#0052cc}
+.text-primary{color:#0066ff!important}.bg-primary{background-color:#0066ff!important}
+.pd-btn{font-size:1rem;padding:.65rem 1.15rem}
+.pd-btn-primary{background:linear-gradient(135deg,#0066ff,#3d8bff);box-shadow:0 10px 22px rgba(0,102,255,.25)}
+.pd-btn-soft{background:#eaf2ff;color:#0052cc}
+.pd-pill,.pd-badge,.badge{font-size:.82rem}
+
+/* Form */
+.form-label{font-size:.98rem;font-weight:600;margin-bottom:.4rem}
+.form-control,.form-select,.pd-input{font-size:1.02rem;min-height:50px;border-radius:12px;border:1.5px solid #d5deec;padding:.65rem .95rem;background-color:#fff}
+textarea.form-control{min-height:100px}
+.form-control:focus,.form-select:focus,.pd-input:focus{border-color:#0066ff;box-shadow:0 0 0 4px rgba(0,102,255,.14)}
+.form-control::placeholder{color:#8a96aa}
+.form-check-input:checked{background-color:#0066ff;border-color:#0066ff}
+
+/* Kartu, tabel, alert */
+.card,.pd-card{border-radius:20px}
+.card{border:1px solid var(--pd-line)}
+.pd-card{border:1px solid var(--pd-line)}
+.table{font-size:1rem}
+.pd-table thead th{font-size:.8rem}
+.alert,.pd-alert{font-size:1rem;border-radius:14px}
+.pd-stat strong{font-size:1.6rem}
+.pd-eyebrow{font-size:.8rem}
+.pd-footer{font-size:.9rem}
+.pd-hero{background:linear-gradient(135deg,#0057e0 0%,#0a6cff 55%,#3d8bff 100%)}
+.pd-store-cover{background:linear-gradient(135deg,#0b63f0,#4d94ff)}
+.pd-icon{background:#eaf2ff;color:#0066ff}
+.pd-icon.green{background:#e9fbf2;color:#15945f}.pd-icon.orange{background:#fff5e8;color:#d77a00}.pd-icon.red{background:#fff0f0;color:#d54848}
+footer{font-size:.95rem}
+
+@media(max-width:767.98px){
+  html{font-size:16.5px}
+  main.container,.main-content{padding-top:1rem!important}
+  .pd-card .card-body,.card-body{padding:1.15rem}
+  .pd-page-hero{padding:1.2rem}
+}
+.pd-logo-img{height:40px;width:auto;vertical-align:middle}
+.pd-brand .pd-logo-img+span{margin-left:.4rem}

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 470" role="img" aria-label="Mahasiswa tersenyum menerima dokumen cetak dari kurir di depan gerai percetakan">
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff0ff"/><stop offset="1" stop-color="#a9d0ff"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity=".08"/></linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#00255c" flood-opacity=".25"/></filter>
+  </defs>
+
+  <!-- gerai percetakan -->
+  <g filter="url(#sh)">
+    <rect x="50" y="95" width="500" height="340" rx="22" fill="#ffffff"/>
+    <rect x="50" y="95" width="500" height="46" rx="22" fill="#0b2a63"/>
+    <rect x="50" y="120" width="500" height="21" fill="#0b2a63"/>
+    <text x="300" y="127" text-anchor="middle" font-family="Poppins,Segoe UI,Arial,sans-serif" font-weight="800" font-size="22" fill="#fff" letter-spacing="3">PRINT<tspan fill="#5aa2ff">DEKAT</tspan></text>
+    <!-- kanopi -->
+    <g>
+      <path d="M50 141h500v34c0 14-16 14-31 0-15 14-31 14-46 0-15 14-31 14-46 0-15 14-31 14-46 0-15 14-31 14-46 0-15 14-31 14-46 0-15 14-31 14-46 0-15 14-31 14-46 0-15 14-31 14-46 0-15 14-31 14-31 0z" fill="#0066ff"/>
+      <path d="M96 141h46v38c-8 8-15 8-23 0-8 8-15 8-23 0zM188 141h46v38c-8 8-15 8-23 0-8 8-15 8-23 0zM280 141h46v38c-8 8-15 8-23 0-8 8-15 8-23 0zM372 141h46v38c-8 8-15 8-23 0-8 8-15 8-23 0zM464 141h46v38c-8 8-15 8-23 0-8 8-15 8-23 0z" fill="#ffffff" opacity=".92"/>
+    </g>
+    <!-- jendela -->
+    <rect x="80" y="215" width="190" height="150" rx="12" fill="url(#glass)"/>
+    <rect x="80" y="215" width="190" height="150" rx="12" fill="none" stroke="#0b2a63" stroke-width="5"/>
+    <path d="M100 215l-30 150" stroke="#fff" stroke-width="12" opacity=".35" transform="translate(30 0)"/>
+    <!-- mesin printer di jendela -->
+    <rect x="115" y="290" width="110" height="52" rx="10" fill="#fff" stroke="#0b2a63" stroke-width="4"/>
+    <rect x="135" y="268" width="70" height="26" rx="4" fill="#fff" stroke="#0b2a63" stroke-width="4"/>
+    <rect x="128" y="318" width="84" height="6" rx="3" fill="#0066ff"/>
+    <circle cx="205" cy="304" r="4" fill="#22c55e"/>
+    <rect x="140" y="336" width="60" height="22" fill="#fff" stroke="#0b2a63" stroke-width="3"/>
+    <!-- pintu -->
+    <rect x="440" y="215" width="80" height="220" rx="10" fill="#e6f0ff" stroke="#0b2a63" stroke-width="5"/>
+    <circle cx="456" cy="330" r="5" fill="#0b2a63"/>
+    <rect x="452" y="238" width="56" height="34" rx="6" fill="#0066ff"/>
+    <text x="480" y="261" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-weight="700" font-size="15" fill="#fff">BUKA</text>
+  </g>
+  <rect x="0" y="425" width="600" height="45" fill="url(#floor)"/>
+  <ellipse cx="300" cy="438" rx="250" ry="12" fill="#00255c" opacity=".18"/>
+
+  <!-- KURIR (kiri) -->
+  <g>
+    <!-- kaki -->
+    <rect x="152" y="352" width="26" height="82" rx="8" fill="#1e3a8a"/>
+    <rect x="186" y="352" width="26" height="82" rx="8" fill="#1e3a8a"/>
+    <rect x="146" y="424" width="38" height="14" rx="7" fill="#0f172a"/>
+    <rect x="182" y="424" width="38" height="14" rx="7" fill="#0f172a"/>
+    <!-- tas kurir -->
+    <rect x="118" y="262" width="52" height="64" rx="12" fill="#ff8a00"/>
+    <!-- badan -->
+    <path d="M148 262c0-14 10-22 34-22s34 8 34 22v96h-68z" fill="#ffb21a"/>
+    <path d="M182 240v118" stroke="#e59400" stroke-width="3"/>
+    <rect x="156" y="290" width="22" height="14" rx="3" fill="#fff" opacity=".9"/>
+    <!-- leher & kepala -->
+    <rect x="174" y="226" width="16" height="18" rx="6" fill="#f2b58a"/>
+    <circle cx="182" cy="206" r="30" fill="#f6c19c"/>
+    <path d="M152 202c0-26 14-38 32-38s30 12 30 36z" fill="#ff8a00"/>
+    <rect x="148" y="196" width="76" height="10" rx="5" fill="#e67600"/>
+    <circle cx="172" cy="214" r="3.4" fill="#0f172a"/><circle cx="196" cy="214" r="3.4" fill="#0f172a"/>
+    <path d="M170 224q13 12 28 0" fill="none" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
+    <!-- lengan kanan menyodorkan dokumen -->
+    <path d="M208 262c26 6 44 22 64 34" fill="none" stroke="#ffb21a" stroke-width="22" stroke-linecap="round"/>
+    <circle cx="276" cy="300" r="12" fill="#f6c19c"/>
+  </g>
+
+  <!-- DOKUMEN JILID -->
+  <g transform="rotate(-8 300 300)" filter="url(#sh)">
+    <rect x="262" y="262" width="78" height="100" rx="6" fill="#ffffff"/>
+    <rect x="258" y="258" width="78" height="100" rx="6" fill="#0066ff"/>
+    <rect x="258" y="258" width="14" height="100" rx="5" fill="#0047b3"/>
+    <rect x="284" y="278" width="40" height="6" rx="3" fill="#fff" opacity=".95"/>
+    <rect x="284" y="292" width="30" height="5" rx="2.5" fill="#fff" opacity=".7"/>
+    <rect x="284" y="322" width="38" height="22" rx="4" fill="#fff" opacity=".95"/>
+    <path d="M292 333l6 6 12-12" fill="none" stroke="#0066ff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- MAHASISWA (kanan) -->
+  <g>
+    <!-- ransel -->
+    <rect x="418" y="254" width="48" height="84" rx="16" fill="#0b2a63"/>
+    <rect x="428" y="288" width="28" height="22" rx="6" fill="#1d4ed8"/>
+    <!-- kaki -->
+    <rect x="372" y="352" width="26" height="82" rx="8" fill="#334155"/>
+    <rect x="406" y="352" width="26" height="82" rx="8" fill="#334155"/>
+    <rect x="364" y="424" width="40" height="14" rx="7" fill="#fff" stroke="#0f172a" stroke-width="3"/>
+    <rect x="402" y="424" width="40" height="14" rx="7" fill="#fff" stroke="#0f172a" stroke-width="3"/>
+    <!-- badan -->
+    <path d="M364 262c0-14 10-22 34-22s34 8 34 22v96h-68z" fill="#ffffff"/>
+    <path d="M364 262c0-14 10-22 34-22s34 8 34 22v30h-68z" fill="#e8f1ff"/>
+    <path d="M398 240l-12 16 12 10 12-10z" fill="#0066ff"/>
+    <!-- tali ransel -->
+    <path d="M382 246v70M414 246v70" stroke="#0b2a63" stroke-width="7" stroke-linecap="round"/>
+    <!-- leher & kepala -->
+    <rect x="390" y="226" width="16" height="18" rx="6" fill="#d99a6c"/>
+    <circle cx="398" cy="206" r="30" fill="#e3a678"/>
+    <path d="M366 204c-4-30 14-48 36-46 22 2 34 20 28 46-6-14-16-20-30-20-14 0-26 6-34 20z" fill="#1f1308"/>
+    <circle cx="388" cy="212" r="3.4" fill="#0f172a"/><circle cx="412" cy="212" r="3.4" fill="#0f172a"/>
+    <path d="M384 222q14 15 30 0z" fill="#fff" stroke="#0f172a" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="378" cy="222" r="5" fill="#ff8a8a" opacity=".5"/><circle cx="420" cy="222" r="5" fill="#ff8a8a" opacity=".5"/>
+    <!-- lengan kiri menerima dokumen -->
+    <path d="M372 266c-24 4-40 18-52 34" fill="none" stroke="#ffffff" stroke-width="22" stroke-linecap="round"/>
+    <path d="M372 266c-24 4-40 18-52 34" fill="none" stroke="#dbe7fb" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+    <circle cx="316" cy="304" r="12" fill="#e3a678"/>
+  </g>
+
+  <!-- ikon melayang -->
+  <g filter="url(#sh)">
+    <g transform="translate(466 36)">
+      <path d="M32 0C14 0 0 14 0 31c0 23 32 49 32 49s32-26 32-49C64 14 50 0 32 0z" fill="#ff4d4f"/>
+      <circle cx="32" cy="30" r="12" fill="#fff"/>
+    </g>
+    <g transform="translate(36 38) rotate(-10)">
+      <rect width="64" height="80" rx="8" fill="#fff"/>
+      <path d="M44 0l20 20H44z" fill="#cfe0ff"/>
+      <rect x="10" y="30" width="38" height="5" rx="2.5" fill="#0066ff"/><rect x="10" y="42" width="44" height="5" rx="2.5" fill="#9ec3ff"/><rect x="10" y="54" width="30" height="5" rx="2.5" fill="#9ec3ff"/>
+    </g>
+    <g transform="translate(300 24)">
+      <rect width="118" height="44" rx="22" fill="#fff"/>
+      <circle cx="24" cy="22" r="12" fill="#22c55e"/>
+      <path d="M18 22l5 5 9-10" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="44" y="28" font-family="Poppins,Arial,sans-serif" font-weight="700" font-size="16" fill="#0b2a63">Siap ambil!</text>
+    </g>
+  </g>
+</svg>

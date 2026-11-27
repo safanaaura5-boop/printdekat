@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+  <title id="title">Ilustrasi layanan print</title>
+  <rect width="480" height="360" rx="28" fill="#eef4ff"/>
+  <circle cx="390" cy="72" r="44" fill="#d9e8ff"/>
+  <path d="M156 48h168v104H156z" fill="#fff" stroke="#2466cc" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M104 146h272a36 36 0 0 1 36 36v89H68v-89a36 36 0 0 1 36-36Z" fill="#347bea"/>
+  <path d="M145 218h190v100H145z" fill="#fff" stroke="#2466cc" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M177 246h126M177 275h94" stroke="#9bbdf0" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="350" cy="180" r="9" fill="#c6f0dc"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+  <title id="title">Ilustrasi layanan percetakan</title>
+  <rect width="480" height="360" rx="28" fill="#f3f5ff"/>
+  <path d="M164 54h160v237H164z" fill="#fff" stroke="#6b6cc8" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M195 101h98M195 137h98M195 173h67" stroke="#c4c6ee" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="299" cy="244" r="42" fill="#dfebff" stroke="#3979cf" stroke-width="9"/>
+  <path d="m277 243 15 15 29-34" fill="none" stroke="#3979cf" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" width="100%" height="100%">
+  <!-- Icon Background Container -->
+  <rect x="10" y="10" width="100" height="100" rx="24" fill="#0066FF"/>
+  
+  <!-- Icon Document / Paper -->
+  <path d="M42 32 C42 29.79 43.79 28 46 28 H66 L78 40 V82 C78 84.21 76.21 86 74 86 H46 C43.79 86 42 84.21 42 82 Z" fill="#FFFFFF"/>
+  
+  <!-- Paper Corner Fold -->
+  <path d="M66 28 V40 H78 Z" fill="#D0E2FF"/>
+  
+  <!-- Location Pin Overlay on Paper -->
+  <circle cx="60" cy="62" r="11" fill="#0066FF"/>
+  <circle cx="60" cy="62" r="4.5" fill="#FFFFFF"/>
+
+  <!-- Logo Text -->
+  <text x="130" y="72" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="38" fill="#1E293B" letter-spacing="-1">
+    PRINT<tspan fill="#0066FF">DEKAT</tspan>
+  </text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+  <title id="title">Ilustrasi layanan laminasi</title>
+  <rect width="480" height="360" rx="28" fill="#eaf8f5"/>
+  <path d="M132 62h216v238H132z" fill="#b9ece1" stroke="#298f7a" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M155 85h170v191H155z" fill="#fff" stroke="#298f7a" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M184 126h112M184 158h112M184 190h77" stroke="#b3d9d3" stroke-width="10" stroke-linecap="round"/>
+  <path d="m318 70 42 13-38 133-42-13z" fill="#fff0b8" stroke="#d3a33c" stroke-width="8" stroke-linejoin="round"/>
+  <path d="m302 113 31 9" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+</svg>

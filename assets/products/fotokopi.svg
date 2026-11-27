@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+  <title id="title">Ilustrasi layanan fotokopi</title>
+  <rect width="480" height="360" rx="28" fill="#f1f5ff"/>
+  <path d="M146 44h178v100H146z" fill="#fff" stroke="#4467b3" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M101 137h278a34 34 0 0 1 34 34v92H67v-92a34 34 0 0 1 34-34Z" fill="#7f93c7"/>
+  <path d="M133 210h214v108H133z" fill="#fff" stroke="#4467b3" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M165 240h150M165 271h104" stroke="#c1cce8" stroke-width="10" stroke-linecap="round"/>
+  <rect x="291" y="157" width="54" height="15" rx="7" fill="#d7f0e2"/>
+  <circle cx="121" cy="172" r="8" fill="#fff"/>
+</svg>

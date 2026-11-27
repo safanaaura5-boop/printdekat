@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+  <title id="title">Ilustrasi layanan jilid</title>
+  <rect width="480" height="360" rx="28" fill="#f3efff"/>
+  <path d="M110 72a32 32 0 0 1 32-32h100v252H142a32 32 0 0 0-32 32Z" fill="#8366df"/>
+  <path d="M242 40h96a32 32 0 0 1 32 32v252a32 32 0 0 0-32-32h-96Z" fill="#fff" stroke="#6047bd" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M242 40v252" stroke="#6047bd" stroke-width="10"/>
+  <path d="M154 116h54M154 149h54M278 105h56M278 139h56M278 173h44" stroke="#c6b8f5" stroke-width="9" stroke-linecap="round"/>
+  <path d="M169 224h142" stroke="#f0c66a" stroke-width="12" stroke-linecap="round"/>
+</svg>

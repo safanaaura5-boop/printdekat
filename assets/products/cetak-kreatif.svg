@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+  <title id="title">Ilustrasi cetak foto, poster, atau spanduk</title>
+  <rect width="480" height="360" rx="28" fill="#fff5ec"/>
+  <rect x="94" y="45" width="292" height="270" rx="18" fill="#fff" stroke="#c8763e" stroke-width="10"/>
+  <rect x="122" y="73" width="236" height="155" rx="10" fill="#d9f0e8"/>
+  <circle cx="291" cy="117" r="26" fill="#f5c46d"/>
+  <path d="m137 212 66-70 44 43 41-47 56 74Z" fill="#76b89f"/>
+  <path d="M152 265h176M181 289h118" stroke="#f0c69e" stroke-width="10" stroke-linecap="round"/>
+</svg>

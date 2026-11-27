@@ -1,0 +1,71 @@
+/* PrintDekat - Tampilan HP: semua tersusun ke bawah, tidak ada geser samping. */
+@media screen and (max-width: 767.98px) {
+
+  /* Jaring pengaman: halaman tidak boleh lebih lebar dari layar */
+  html, body { max-width: 100%; overflow-x: hidden; }
+  img, video, canvas, iframe, svg, .leaflet-container, .pd-map { max-width: 100%; }
+  .pd-card, .card, .alert, .pd-alert, .pd-notif, .pd-service { overflow-wrap: anywhere; }
+  .pd-code, code { word-break: break-all; white-space: normal; }
+  .container, .container-fluid, .pd-wrap { padding-left: 16px; padding-right: 16px; }
+  main.container { padding-top: 1.25rem !important; padding-bottom: 2rem !important; }
+
+  /* Navbar: elemen turun ke bawah, bukan memanjang ke samping */
+  .pd-nav .container, .navbar > .container { flex-wrap: wrap; row-gap: 8px; }
+  .pd-nav .d-flex { flex-wrap: wrap; }
+  .adm-scroll { overflow: visible !important; }
+  .adm-link { display: block; width: 100%; white-space: normal; }
+
+  /* Kartu hero & tombol aksi tersusun vertikal */
+  .pd-hero .d-flex, .pd-page-hero .d-flex { flex-wrap: wrap; }
+  .pd-hero .d-flex.flex-wrap .pd-btn, .pd-page-hero > .pd-btn { flex: 1 1 100%; text-align: center; }
+  .pd-hero h1 { font-size: 1.6rem; }
+
+  /* Grid statistik: satu kolom penuh */
+  .row > [class*="col-6"], .row > [class*="col-4"], .row > [class*="col-3"] { }
+  .pagination { flex-wrap: wrap; }
+
+  /* Form & filter: tiap kolom turun ke bawah */
+  .input-group { flex-wrap: nowrap; }
+  .form-select, .form-control { max-width: 100%; }
+  form.d-flex:not(.d-inline):not([class*="gap-1"]) { flex-wrap: wrap; }
+  form.d-flex > .form-control, form.d-flex > .form-select, form.d-flex > .pd-input { flex: 1 1 100%; }
+
+  /* TABEL -> KARTU. Setiap baris menjadi satu kartu, kolom disusun ke bawah. */
+  .table-responsive, .pd-table-wrap { overflow-x: visible !important; }
+  table, table.pd-table, table.adm-table, .table-responsive > table {
+    min-width: 0 !important; width: 100% !important; border-spacing: 0 !important; border-collapse: collapse;
+  }
+  table thead { display: none; }
+  table, table tbody, table tfoot, table tr, table td, table th { display: block; width: 100% !important; box-sizing: border-box; }
+  table tbody tr {
+    margin: 0 0 14px; padding: 6px 0; background: #fff !important;
+    border: 1px solid #e8edf5; border-radius: 16px; box-shadow: 0 6px 18px rgba(30,41,59,.06) !important;
+  }
+  table tbody td, table tbody th {
+    display: block; text-align: left !important; padding: 8px 16px !important;
+    border: 0 !important; border-radius: 0 !important; background: transparent !important; box-shadow: none !important;
+  }
+  table tbody td + td { border-top: 1px dashed #eef1f7 !important; }
+  table tbody td[data-label]::before {
+    content: attr(data-label); display: block; margin-bottom: 2px;
+    font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #8792a5;
+  }
+  table tbody td .btn, table tbody td .pd-btn { margin-top: 4px; }
+  table tbody td form.d-flex { flex-wrap: wrap; }
+  table tbody td form.d-flex .form-select { flex: 1 1 100%; }
+
+  /* Baris total (tfoot): label kiri, nilai kanan */
+  table tfoot tr { display: flex; justify-content: space-between; gap: 12px; padding: 6px 4px; border-top: 2px solid #e8edf5; }
+  table tfoot td, table tfoot th { width: auto !important; padding: 6px 12px; text-align: left; }
+  table tfoot td::before { display: none; }
+
+  /* Peta, grafik, dan galeri */
+  .pd-map { height: 300px; }
+  canvas { max-width: 100% !important; }
+  .pd-store-photo-frame { height: 200px; }
+
+  /* Timeline & kartu lain tidak boleh lebih lebar dari layar */
+  .pd-timeline-item { min-width: 0; }
+  .pd-timeline-item > div, .pd-store-body, .min-w-0 { min-width: 0; }
+  .captcha-box { flex-wrap: wrap; }
+}
